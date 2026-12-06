@@ -1,14 +1,23 @@
 #EXTM3U
 
-# ==============================
-# 🇵🇪 PERÚ
-# ==============================
+# =================================
+# 🇵🇪 PERÚ - CANALES NACIONALES
+# =================================
 
 #EXTINF:-1 tvg-name="América TV Original" group-title="🇵🇪 PERÚ",América TV Original
 http://190.93.224.42/AMERICA-TV/index.m3u8
 
-#EXTINF:-1 tvg-id="AmericaTV.pe" tvg-name="América TV" group-title="Perú",América TV
+#EXTINF:-1 tvg-id="AmericaTV.pe" tvg-name="América TV" group-title="🇵🇪 PERÚ",América TV
 http://201.230.137.204:8000/play/a0fm/index.m3u8
+
+#EXTINF:-1 tvg-name="Panamericana TV" group-title="🇵🇪 PERÚ",Panamericana TV
+http://190.93.224.42/PANAMERICANA/index.m3u8
+
+#EXTINF:-1 tvg-name="ATV" group-title="🇵🇪 PERÚ",ATV
+http://190.93.224.42/ATV/index.m3u8
+
+#EXTINF:-1 tvg-name="TV Perú" group-title="🇵🇪 PERÚ",TV Perú
+https://cdnhd.iblups.com/hls/OVJNKV4FGR.m3u8
 
 #EXTINF:-1 tvg-name="Latina" group-title="🇵🇪 PERÚ",Latina
 https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8
@@ -19,14 +28,23 @@ https://luna-4-video.mediaserver.digital/exitosatv_233b-4b49-a726-5a451262/index
 #EXTINF:-1 tvg-name="Cosmos TV" group-title="🇵🇪 PERÚ",Cosmos TV
 https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8
 
-# ==============================
-# 📡 PERÚ REGIONALES
-# ==============================
+#EXTINF:-1 tvg-name="Global TV" group-title="🇵🇪 PERÚ",Global TV
+https://live-evg7.tv360.bitel.com.pe/bitel/global_abr/playlist.m3u8
+
+#EXTINF:-1 tvg-name="La Tele" group-title="🇵🇪 PERÚ",La Tele
+https://cablered.iptvperu.tv:1936/cablered/la_tele.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Nacional TV Perú" group-title="🇵🇪 PERÚ",Nacional TV Perú
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/nacionaltv_peru.stream/playlist.m3u8
+
+# =================================
+# 📡 PERÚ - REGIONALES
+# =================================
 
 #EXTINF:-1 tvg-name="Cajamarca TV" group-title="📡 REGIONALES",Cajamarca TV
 https://live-evg8.tv360.bitel.com.pe/bitel/cajamarcatvSRT/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Canal 21 Huancayo" group-title="📡 REGIONALES",TV Wanka - Canal 21 Huancayo
+#EXTINF:-1 tvg-name="TV Wanka" group-title="📡 REGIONALES",TV Wanka - Canal 21 Huancayo
 https://live-evg11.tv360.bitel.com.pe/bitel/tvwanka/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Canal 25 Ayacucho" group-title="📡 REGIONALES",Canal 25 Ayacucho
@@ -44,15 +62,52 @@ https://live-evg7.tv360.bitel.com.pe/bitel/piuratvSRT/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Norte Chiclayo" group-title="📡 REGIONALES",TV Norte Chiclayo
 https://live-evg5.tv360.bitel.com.pe/bitel/tvnorte/playlist.m3u8
 
-#EXTINF:-1 tvg-name="TV+ Chincha" group-title="📡 REGIONALES",TV+ Chincha
+#EXTINF:-1 tvg-name="TV Chincha" group-title="📡 REGIONALES",TV+ Chincha
 https://live-evg11.tv360.bitel.com.pe/bitel/tvchincha/playlist.m3u8
 
-# ==============================
-# 🌎 INTERNACIONALES
-# ==============================
+#EXTINF:-1 tvg-name="Cultura 24" group-title="📡 REGIONALES",Cultura 24
+https://www.opencaster.com/resources/hls_stream/cultura24.m3u8
+
+#EXTINF:-1 tvg-name="BHTV" group-title="📡 REGIONALES",BHTV
+http://cdn2.ujjina.com:1935/iptvbhtv/livebhtvtv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Atlantis Radio TV" group-title="📡 REGIONALES",Atlantis Radio TV
+https://live-evg8.tv360.bitel.com.pe/bitel/atlantisSRT/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Casma TV" group-title="📡 REGIONALES",Casma TV
+https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Charapa TV" group-title="📡 REGIONALES",Charapa TV
+https://live-evg10.tv360.bitel.com.pe/bitel/charapatvSRT/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Dac TV" group-title="📡 REGIONALES",Dac TV
+https://live-evg8.tv360.bitel.com.pe/bitel/dactvSRT/playlist.m3u8
+
+# =================================
+# 🌎 INTERNACIONALES - ESPAÑOL
+# =================================
 
 #EXTINF:-1 tvg-name="France 24 Español" group-title="🌎 INTERNACIONALES",France 24 Español
 https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
+
+#EXTINF:-1 tvg-name="CNN en Español" group-title="🌎 INTERNACIONALES",CNN en Español
+https://turnerlive.akamaized.net/hls/live/2006634/cnnespanol/master.m3u8
+
+#EXTINF:-1 tvg-name="HispanTV" group-title="🌎 INTERNACIONALES",HispanTV
+https://live.presstv.ir/hls/hispantv.m3u8
+
+#EXTINF:-1 tvg-name="RT en Español" group-title="🌎 INTERNACIONALES",RT en Español
+https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
+
+#EXTINF:-1 tvg-name="TV BRICS Español" group-title="🌎 INTERNACIONALES",TV BRICS Español
+https://espbrics.mediacdn.ru/cdn/brics/spanish/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-name="TeleSUR" group-title="🌎 INTERNACIONALES",TeleSUR
+https://cdnesmain.telesur.ultrabase.net/mbliveMain/hd/chunklist.m3u8
+
+# =================================
+# 🌎 INTERNACIONALES - NOTICIAS
+# =================================
 
 #EXTINF:-1 tvg-name="Al Jazeera English" group-title="🌎 INTERNACIONALES",Al Jazeera English
 https://live-hls-web-aje.getaj.net/AJE/index.m3u8
@@ -81,9 +136,12 @@ https://reuters-reutersnow-1-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Euronews English" group-title="🌎 INTERNACIONALES",Euronews English
 https://d1mpprlbe8tn2j.cloudfront.net/v1/master/7b67fbda7ab859400a821e9aa0deda20ab7ca3d2/euronewsLive/87O7AhxRUdeeIVqf/ewnsabren_eng.m3u8
 
-# ==============================
+#EXTINF:-1 tvg-name="NHK World Japan" group-title="🌎 INTERNACIONALES",NHK World Japan
+https://nhkworld-tv.akamaized.net/hls/live/2003458/nhkworld-tv/index.m3u8
+
+# =================================
 # 🧒 INFANTILES
-# ==============================
+# =================================
 
 #EXTINF:-1 tvg-name="Canal Infantil" group-title="🧒 INFANTILES",Canal Infantil
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/canalinfantil/playlist.m3u8
@@ -102,3 +160,16 @@ https://dai2.xumo.com/amagi_hls_data_xumo1212A-redboxkabillion/CDN/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Spacetoon" group-title="🧒 INFANTILES",Spacetoon
 https://streams.spacetoon.com/live/stchannel/smil:livesmil.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Canal IPe" group-title="🧒 INFANTILES",Canal IPe
+https://cdnh4.iblups.com/hls/OVJNKV4pSr.m3u8
+
+#EXTINF:-1 tvg-name="Chikitoonz" group-title="🧒 INFANTILES",Chikitoonz
+http://45.70.201.81:8000/play/a00p/index.m3u8
+
+# =================================
+# 🔬 CIENCIA Y DOCUMENTALES
+# =================================
+
+#EXTINF:-1 tvg-name="NASA TV" group-title="🔬 CIENCIA Y DOCUMENTALES",NASA TV
+https://ntv1.akamaized.net/hls/live/2014504/ntv1/master.m3u8
